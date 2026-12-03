@@ -4,3 +4,4 @@
   index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png
 للتحديث: استبدل index.html و sw.js فقط. بيانات الفنيين تبقى في هواتفهم.
 من v1.8: النسخة محمية وتعمل فقط على الرابط mazinrazaq93-ai.github.io/Tech-Tool/ — لا تعمل إذا نُسخت لموقع آخر أو فُتحت كملف.
+من v2.0: سجل الصرف — «صرفت» و«سجلي» مع رقم MR أمام كل مادة.
